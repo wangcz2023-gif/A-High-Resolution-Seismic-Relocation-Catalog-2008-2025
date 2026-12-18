@@ -1,6 +1,0 @@
-The catalog was generated using a single automated pipeline comprising seven sequential steps, Code released with the dataset (Code availability) covers steps(3)-(7).
-(3) Phase-level quality control through the application of phase-specific epicentral-distance windows, followed by robust regression of travel time against epicentral distance and residual-based screening. 
-(4) Event-level quality control to retain events satisfying Nₚ + Nₛ ≥ 8 and Nₛ ≥ 2, where Nₚ and Nₛ denote the numbers of retained P- and S-wave arrivals, respectively. 
-(5) Subdivision of the study region into 900 overlapping boxes and generation of differential travel-time files using ph2dt. 
-(6) Relocation of events in each box using tomoDD in location-only mode, with the velocity model held fixed throughout the inversion, followed by merging of the box-specific solutions. 
-(7) Assessment of location uncertainties and validation of the relocated catalog. 
